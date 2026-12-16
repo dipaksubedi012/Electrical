@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Electrical Diagrams &amp; Explanations</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f6f9;
+      color: #1e293b;
+      padding: 24px;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+    header h1 {
+      font-size: 1.8rem;
+      color: #0f172a;
+      margin-bottom: 6px;
+    }
+    header p {
+      color: #64748b;
+    }
+    .diagram-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 24px;
+      margin-bottom: 32px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+    .diagram-card h2 {
+      font-size: 1.35rem;
+      color: #0f172a;
+      border-bottom: 2px solid #f1f5f9;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+    .image-box {
+      text-align: center;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 24px;
+    }
+    .image-box img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 4px;
+    }
+    .image-caption {
+      font-size: 0.85rem;
+      color: #64748b;
+      margin-top: 8px;
+    }
+    .explanation-section h3 {
+      font-size: 1.1rem;
+      color: #1e3a8a;
+      margin-top: 16px;
+      margin-bottom: 8px;
+    }
+    .explanation-section ul {
+      padding-left: 20px;
+      margin-bottom: 12px;
+    }
+    .explanation-section li {
+      margin-bottom: 8px;
+    }
+    .highlight {
+      font-weight: 600;
+      color: #0f172a;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Electrical Schematic Diagrams &amp; Explanations</h1>
+      <p>3-Phase Industrial Metering, Motor Control System &amp; Power Changeover Switch</p>
+    </header>
+
+    <!-- ==================== DIAGRAM 1 ==================== -->
+    <section class="diagram-card">
+      <h2>1. 3-Phase Metering, Motor Power &amp; Control System</h2>
+
+      <div class="image-box">
+        <!-- Make sure 7.png is in the same folder as this HTML file -->
+        <img src="7.png" alt="3-Phase Metering and Motor Control Schematic Diagram" />
+        <p class="image-caption">Figure 1: Complete 3-Phase Busbar, Metering Panel, DOL Motor Starter &amp; Auxiliary Motor Circuit (7.png)</p>
+      </div>
+
+      <div class="explanation-section">
+        <h3>A. Main 3-Phase Supply Busbars</h3>
+        <ul>
+          <li><span class="highlight">Lines (L1, L2, L3 &amp; N):</span> Four main horizontal busbars at the top supply three-phase alternating current (L1, L2, L3) and a Neutral (N) wire to all meters and motor loads below.</li>
+        </ul>
+
+        <h3>B. Panel Metering Section</h3>
+        <ul>
+          <li><span class="highlight">kWh Meter:</span> Measures total electrical energy consumed by the system across all three phases and neutral.</li>
+          <li><span class="highlight">Voltmeter (V) &amp; Selector Switch:</span> Measures voltage. The selector switch lets the operator toggle between phase-to-phase voltages (L1?L2, L2?L3, L3?L1) or phase-to-neutral voltages (L1?N, L2?N, L3?N).</li>
+          <li><span class="highlight">Ammeter (A) &amp; Current Transformers (CTs):</span> Measures line current safely. CTs step down high line currents into small, safe currents for the ammeter dial.</li>
+          <li><span class="highlight">Frequency Meter (Hz):</span> Monitors the AC supply frequency (typically 50 Hz or 60 Hz) to ensure power stability.</li>
+        </ul>
+
+        <h3>C. Power Supply Diagram (DOL Motor Starter)</h3>
+        <ul>
+          <li><span class="highlight">3-Phase Breaker (MCCB):</span> Protects the motor circuit against short circuits and allows manual power isolation.</li>
+          <li><span class="highlight">K1 (Contactor):</span> An electromagnetically controlled switch that connects or disconnects three-phase power to the motor.</li>
+          <li><span class="highlight">Overload Relay:</span> Protects the motor windings from overheating by tripping the control circuit if current stays too high for too long.</li>
+          <li><span class="highlight">3-Phase Motor &amp; Earth (E):</span> Converts electrical energy into mechanical rotation, with the metal frame connected to Earth (E) for safety against electric shock.</li>
+        </ul>
+
+        <h3>D. Control Diagram (Contactor System)</h3>
+        <ul>
+          <li><span class="highlight">OFF Pushbutton (NC):</span> Normally Closed button wired in series; pressing it breaks the circuit and stops the motor.</li>
+          <li><span class="highlight">ON Pushbutton (NO):</span> Normally Open button; pressing it sends power to the K1 contactor coil (A1?A2) to start the motor.</li>
+          <li><span class="highlight">Latching Contact (NO):</span> Connected in parallel with the ON button so the contactor stays energized after the ON button is released.</li>
+        </ul>
+
+        <h3>E. Auxiliary Motor Feeder</h3>
+        <ul>
+          <li><span class="highlight">3-Phase MCCB &amp; Manual Switch:</span> A secondary branch feeder that powers a second 3-phase motor directly through a breaker and manual disconnect switch.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ==================== DIAGRAM 2 ==================== -->
+    <section class="diagram-card">
+      <h2>2. 3-Phase Power Changeover Switch</h2>
+
+      <div class="image-box">
+        <!-- Make sure 8.png is in the same folder as this HTML file -->
+        <img src="8.png" alt="3-Phase Power Changeover Switch Diagram" />
+        <p class="image-caption">Figure 2: Power Station Supply vs. Generator Supply Changeover Switch (8.png)</p>
+      </div>
+
+      <div class="explanation-section">
+        <h3>How the Changeover Circuit Works</h3>
+        <ul>
+          <li><span class="highlight">Power Station Supply (Line / Source 1):</span> The primary three-phase utility grid power feeding the top terminals of the switch.</li>
+          <li><span class="highlight">Generator Supply (Source 2):</span> The backup three-phase generator power feeding the bottom terminals of the switch.</li>
+          <li><span class="highlight">Load Point:</span> The central common terminals connected to the building or machinery load.</li>
+          <li><span class="highlight">Changer (Changeover Switch):</span> A 3-pole double-throw (3PDT) mechanical switch that selects either the top source (Grid) or bottom source (Generator). It guarantees both sources are never connected at the same time, preventing dangerous back-feeding.</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+</body>
+</html>

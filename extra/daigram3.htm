@@ -1,0 +1,128 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Step-by-Step Electrical Wiring Connections</title>
+  <style>
+   
+    
+   
+    .step-card {
+      background: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+      padding: 25px;
+      margin-bottom: 25px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+      align-items: center;
+    }
+    .image-box {
+      flex: 1 1 320px;
+      background: #fafafa;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 15px;
+      text-align: center;
+    }
+    .image-box img {
+      max-width: 100%;
+      height: auto;
+    
+    .img-caption {
+      font-size: 12px;
+      color: #666;
+      margin-top: 8px;
+      font-weight: bold;
+    }
+    
+   
+    .text-box p {
+      line-height: 1.6;
+      margin-bottom: 10px;
+    }
+    .text-box ul {
+      padding-left: 20px;
+      line-height: 1.6;
+    }
+    .live { color: #c53030; font-weight: bold; }
+    .neutral { color: #111111; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+  
+    <h1>Electrical Wiring Connections </h1>
+
+    <!-- SECTION 1: 1.png -->
+    <div class="step-card">
+      <div class="image-box">
+        <img src="3gang.png" alt="Power Supply Source L and N">
+        <h2>Figure 1: Supply Source (1.png)</h2>
+      </div>
+      <div class="text-box">
+        <h2>1. Main Power Supply (L &amp; N)</h2>
+        <p><strong>Definition:</strong> The incoming AC electrical feed that powers the entire lighting and fan circuit.</p>
+        <ul>
+          <li><span class="live">Live Wire (L - Red):</span> Carries incoming voltage from the breaker down the left side to feed all switches.</li>
+          <li><span class="neutral">Neutral Wire (N - Black):</span> Runs directly across the top and down the right side to connect directly to every load without passing through any switch.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- SECTION 2: 2.png -->
+    <div class="step-card">
+      <div class="image-box">
+        <img src="switchdimmer.png" alt="One Gang One Way Switch Connection">
+        <h2>Figure 2: 1-Gang 1-Way Switch (2.png)</h2>
+      </div>
+      <div class="text-box">
+        <h2>2. One-Gang One-Way Switch Connection</h2>
+        <p><strong>Definition:</strong> A single-pole switch with one input terminal (COM) and one output terminal (L1) used to control a single load from one location.</p>
+        <ul>
+          <li><strong>Input Connection:</strong> Taps into the main <span class="live">Red Live wire</span> to receive constant power.</li>
+          <li><strong>Output Connection:</strong> Sends a switched Live wire directly to <strong>Bulb 1</strong>. Flipping this switch opens or closes the circuit to turn Bulb 1 on or off.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- SECTION 3: 3.png -->
+    <div class="step-card">
+      <div class="image-box">
+        <img src="3.png" alt="Three Gang One Way Switch Connection">
+        <h2>Figure 3: 3-Gang 1-Way Switch (3.png)</h2>
+      </div>
+      <div class="text-box">
+        <h2>3. Three-Gang One-Way Switch Connection</h2>
+        <p><strong>Definition:</strong> A single switch plate housing three independent one-way switches to control three separate devices from one wall box.</p>
+        <ul>
+          <li><strong>Common Live Loop:</strong> The incoming <span class="live">Red Live wire</span> is bridged (jumpered) across all three input terminals on the left side of the switch.</li>
+          <li><strong>Switch 1 Output:</strong> Feeds switched power to <strong>Bulb 2</strong>.</li>
+          <li><strong>Switch 2 Output:</strong> Feeds switched power to the <strong>Fan</strong>.</li>
+          <li><strong>Switch 3 Output:</strong> Feeds switched power to <strong>Bulb 3</strong>.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- SECTION 4: 4.png -->
+    <div class="step-card">
+      <div class="image-box">
+        <img src="4.png" alt="Parallel Loads and Neutral Return">
+        <h2>Figure 4: Parallel Loads &amp; Return Path (4.png)</h2>
+      </div>
+      <div class="text-box">
+        <h2>4. Parallel Load &amp; Neutral Return Connections</h2>
+        <p><strong>Definition:</strong> A parallel wiring arrangement where every electrical load receives the full supply voltage independently.</p>
+        <ul>
+          <li><strong>Independent Operation:</strong> Because each bulb and fan has its own switched Live wire and shared <span class="neutral">Black Neutral return</span>, turning off or removing one bulb does not affect the fan or other bulbs.</li>
+          <li><strong>Complete Circuit:</strong> When any switch is closed, current flows from <strong>L &rarr; Switch &rarr; Load &rarr; N</strong>.</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>

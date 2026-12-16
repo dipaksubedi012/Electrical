@@ -1,0 +1,466 @@
+
+/* =========================================
+   ELECTRICAL PROJECT - COMMON CSS
+   Use this CSS on every HTML page
+   ========================================= */
+
+/* ---------- 1. Basic Reset ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+        font-family:Arial,sans-serif;
+        line-height:1.7;
+        margin:0;
+        padding:20px;
+        background:#f4f7f9;
+        color:#2c2929;
+
+}
+
+
+/* ---------- 2. Main Container ---------- */
+.container{
+width: 90%;
+max-width:1000px;
+margin:auto;
+background:#fff;
+padding:25px;
+border-radius:12px;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+
+/* ---------- 3. Header ---------- */
+header {
+    background: #123b5d;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+    img{
+   max-width:35px;
+}
+.logo img{
+
+	width: 35px;
+    	height: 35px;
+}
+
+
+h1 {
+    margin: 0;
+    text-align:center;
+}
+
+h2 {
+    color: #123b5d;
+    text-align:center;
+}
+
+h3 {
+    text-align:center;
+    color: #176b87;
+}
+
+/* ---------- 4. logo ---------- */
+
+
+
+
+
+/* ---------- 5. Main Content ---------- */
+
+/* ---------- 6. Sections ---------- */
+.section {
+    background: white;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+
+/* ---------- 7. Explanation Box ---------- */
+.box{
+    background:#eef6ff;
+    border-left:5px solid #1976d2;
+    padding:15px;
+    margin:15px 0;
+    border-radius:6px;
+}
+
+.memory{
+    background:#172b3a;
+    color:white;
+    padding:20px;
+    border-radius:10px;
+    font-size:17px;
+}
+
+/* ---------- 8. diagram ---------- */
+.direction{
+    font-size:20px;
+    text-align:center;
+    margin:15px 0}
+
+.diagram{
+    background:#222;
+    color:white;
+    border-radius:8px;
+    text-align:center;
+    font-weight:bold;
+    margin:15px 0;
+    padding: 15px;
+    font-family: monospace;
+    white-space: pre-wrap;
+}
+
+/* ---------- 9. Formula ---------- */
+.formula {
+background: #eaf2f8;
+border: 2px solid #1f4e79;
+padding: 15px;
+text-align: center;
+font-weight: bold;
+border-radius: 8px;
+margin: 15px 0;
+}
+.warning{
+    padding:15px;
+    background:#fff3cd;
+    border-left:5px solid #d8525d;
+    border-radius:5px
+}
+/* ---------- . class ---------- */
+
+.rule,.note{
+margin-top:20px;
+padding:15px;
+border-radius:6px;
+background:#fff3cd;
+border-left:5px solid #ffc107;
+}
+
+.size{
+font-weight:bold;
+}
+.ampere{
+font-weight:bold;
+}
+.component {
+    background: #f8fafc;
+    border-left: 5px solid #176b87;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+
+
+/* ---------- 10. Important / Exam Point ---------- */
+#important {
+    border: 2px solid #ff9800;
+}
+.important{
+    background:#eaf8ed;
+    border-left:5px solid #2e8b57;
+    padding:12px;
+    margin:10px 0;
+}
+.important h2 {
+color: #a66a00;
+}
+.exam {
+    background: #eafbea;
+    padding: 15px;
+    border-left: 5px solid #28a745;
+}
+
+
+
+  /* ---------- 11. Lists ---------- */
+
+
+
+/* ---------- 12. Cards ---------- */
+.card {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* ---------- 13. Tables ---------- */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin:15px 0
+}
+th,td{
+    border:1px solid #ccc;
+    padding:10px;
+    text-align:left
+}
+th{
+    background:#e9eef2;
+}
+tr:nth-child(even){
+background:#f8f9fa;
+}
+
+
+/* ---------- 14.timeline-flow ---------- */
+.timeline {
+margin: 30px 0;
+}
+.timeline-flow {
+padding: 25px;
+margin-top: 30px;
+background: white;
+border-radius: 12px;
+box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+
+}
+.timeline-flow h2 {
+text-align: center;
+color: #1f4e79;
+}
+.flow {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+align-items: center;
+gap: 10px;
+margin-top: 20px;
+}
+.flow-box {
+background: #eaf2f8;
+border: 2px solid #1f4e79;
+padding: 12px 16px;
+border-radius: 8px;
+font-weight: bold;
+text-align: center;
+}
+
+/* ---------- 15. Comparison ---------- */
+.intro{
+text-align:center;
+padding: 20px;
+color:#555;
+margin-bottom:20px;
+}
+.intro,
+.event,
+.people,
+.key-point {
+background: white;
+border-radius: 12px;
+box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.intro h2 {
+margin-top: 0;
+color: #1f4e79;
+}
+/* ---------- 16. Code / HTML Examples ---------- */
+.example {
+    background: #fff8e1;
+    padding: 15px;
+    border-left: 5px solid #ffb300;
+}
+
+/* ---------- 17. Buttons ---------- */
+
+
+
+/* ---------- 18. Footer ---------- */
+.footer {
+    background: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.footer-text {
+    margin: 5px 0;
+}
+
+
+/* ---------- 19. Unique IDs ---------- */
+/* IDs are used only for special/unique elements */
+
+#top {
+    scroll-margin-top: 70px;
+}
+
+#safety {
+    border: 2px solid #e53935;
+}
+
+
+
+       /* ---------- extra ---------- */
+
+
+.event {
+border-left: 5px solid #1f4e79;
+padding: 20px;
+margin-bottom: 20px;
+border-radius: 0 10px 10px 0;
+}
+.event h2 {
+color: #1f4e79;
+margin-top: 0;
+margin-bottom: 8px;
+}
+.year {
+display: inline-block;
+background: #1f4e79;
+color: white;
+padding: 5px 12px;
+border-radius: 20px;
+font-weight: bold;
+margin-bottom: 10px;
+}
+
+.people {
+padding: 25px;
+margin-top: 30px;
+}
+.people h2 {
+color: #1f4e79;
+text-align: center;
+}
+
+
+.arrow {
+font-size: 25px;
+font-weight: bold;
+color: #1f4e79;
+}
+.power-system {
+background: #f8f9fa;
+border: 2px solid #1f4e79;
+padding: 20px;
+border-radius: 10px;
+text-align: center;
+font-weight: bold;
+margin-top: 15px;
+}
+.key-point {
+background: #e8f5e9;
+border-left: 5px solid #2e7d32;
+padding: 20px;
+margin-top: 30px;
+}
+.key-point h2 {
+margin-top: 0;
+color: #2e7d32;
+}
+.key-person {
+font-size: 18px;
+font-weight: bold;
+margin: 10px 0;
+}
+.definition {
+    background: #eaf4ff;
+    padding: 15px;
+    border-left: 5px solid #174a7e;
+}
+.remember {
+    background: #fff8d9;
+    padding: 15px;
+    border-left: 5px solid #e0a800;
+}
+
+
+.number{
+    font-weight:bold;
+}
+.safety{
+    background:#fff3cd;
+    border-left:5px solid #ffc107;
+    padding:15px;
+    margin-top:20px;
+    border-radius:5px;
+}
+.step-up{
+    border-left:5px solid #2e7d32;
+    padding:12px;
+    background:#edf7ed;
+}
+.step-down{
+    border-left:5px solid #ef6c00;
+    padding:12px;
+    background:#fff4e5;
+}
+/* ---------- 20. Responsive Design ---------- */
+@media (max-width: 768px) {
+
+    .container {
+        width: 94%;
+    }
+
+    .header-title {
+        font-size: 24px;
+    }
+
+    .page-title {
+        font-size: 24px;
+    }
+
+    .section {
+        padding: 18px;
+    }
+
+    .section-title {
+        font-size: 20px;
+    }
+
+    .comparison {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-link {
+        padding: 10px;
+    }
+}
+
+
+/* ---------- 21. Small Mobile ---------- */
+@media (max-width: 480px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    .header-title {
+        font-size: 21px;
+    }
+
+    .section-title {
+        font-size: 18px;
+    }
+
+    .formula {
+        font-size: 17px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+}

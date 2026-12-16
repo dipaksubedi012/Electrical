@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electrical Wiring Diagrams & Connection Guide</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      background-color: #f4f6f9;
+      color: #222;
+      padding: 20px;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      background-color: #1e293b;
+      color: #ffffff;
+      padding: 24px;
+      border-radius: 8px;
+      margin-bottom: 24px;
+    }
+    header h1 {
+      font-size: 1.8rem;
+      margin-bottom: 6px;
+    }
+    .diagram-card {
+      background-color: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      padding: 24px;
+      margin-bottom: 28px;
+    }
+    .diagram-card h2 {
+      color: #0f172a;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 8px;
+      margin-bottom: 16px;
+      font-size: 1.4rem;
+    }
+    .image-box {
+      text-align: center;
+      background-color: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 12px;
+      margin-bottom: 18px;
+    }
+    .image-box img {
+      max-width: 100%;
+      height: auto;
+      max-height: 450px;
+      border-radius: 4px;
+    }
+    .section-title {
+      font-weight: bold;
+      color: #1e40af;
+      margin-top: 12px;
+      margin-bottom: 6px;
+      font-size: 1.05rem;
+    }
+    ul {
+      margin-left: 20px;
+      margin-bottom: 14px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    .caution-box {
+      background-color: #fef2f2;
+      border-left: 5px solid #dc2626;
+      padding: 14px 16px;
+      border-radius: 4px;
+      margin-top: 14px;
+    }
+    .caution-box strong {
+      color: #b91c1c;
+      display: block;
+      margin-bottom: 4px;
+      font-size: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Electrical Wiring Diagrams</h1>
+      <p>Circuit Definitions, Connection Details, and Safety Cautions</p>
+    </header>
+
+    <!-- DIAGRAM 4.PNG -->
+    <section class="diagram-card">
+      <h2>1. Sensor-Controlled Bulb Circuit (4.png)</h2>
+      <div class="image-box">
+        <img src="4.png" alt="Sensor controlled light bulb wiring diagram">
+      </div>
+
+      <p class="section-title">Diagram Definition</p>
+      <p>This circuit controls a single light bulb using a manual single-pole switch wired in series with an automatic sensor (such as a PIR motion sensor or photocell light sensor).</p>
+
+      <p class="section-title">Connection Breakdown</p>
+      <ul>
+        <li><strong>Live (L) Wire:</strong> Connects from the main supply into the manual switch, then continues from the switch output into the sensor input.</li>
+        <li><strong>Switched Output:</strong> Flows from the sensor output terminal directly to the live terminal of the bulb.</li>
+        <li><strong>Neutral (N) Wire:</strong> Connects directly from the main supply to the neutral terminal of the bulb.</li>
+      </ul>
+
+      <div class="caution-box">
+        <strong>Caution &amp; Technical Notes:</strong>
+        <ul>
+          <li><strong>3-Wire Sensors:</strong> This drawing works only for 2-wire series sensors. Most modern electronic sensors require a direct <strong>Neutral (N)</strong> connection to power their internal circuitry.</li>
+          <li><strong>Power Isolation:</strong> Always turn off the main circuit breaker before wiring or adjusting the sensor sensitivity.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- DIAGRAM 5.PNG -->
+    <section class="diagram-card">
+      <h2>2. Two-Way Switch Circuit (5.png)</h2>
+      <div class="image-box">
+        <img src="5.png" alt="Two-way switch wiring diagram">
+      </div>
+
+      <p class="section-title">Diagram Definition</p>
+      <p>This circuit allows a single light bulb to be turned ON or OFF from two separate locations, such as the top and bottom of a staircase or both ends of a hallway.</p>
+
+      <p class="section-title">Connection Breakdown</p>
+      <ul>
+        <li><strong>Outer Terminals:</strong> Both two-way switches have Live (L) connected to one outer terminal and Neutral (N) connected to the opposite outer terminal.</li>
+        <li><strong>Common (Middle) Terminals:</strong> The center terminal of the first switch connects to one side of the bulb, and the center terminal of the second switch connects to the other side of the bulb.</li>
+        <li><strong>Operation:</strong> The bulb lights up only when one switch connects to Live (L) and the other connects to Neutral (N).</li>
+      </ul>
+
+      <div class="caution-box">
+        <strong>Critical Safety Caution (Carter System Warning):</strong>
+        <ul>
+          <li><strong>Short-Circuit &amp; Shock Hazard:</strong> Connecting both Live (L) and Neutral (N) to the same switch is known as the <em>Carter system</em> and is prohibited by modern electrical codes.</li>
+          <li><strong>Live Bulb When OFF:</strong> When both switches are set to the Live (L) position, the bulb appears OFF, yet both terminals of the bulb socket remain energized at full voltage.</li>
+          <li><strong>Recommended Fix:</strong> Keep the Neutral (N) wire connected directly to the bulb, feed Live (L) only into the common terminal of the first switch, and connect two traveler wires between the outer terminals of both switches.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- DIAGRAM 6.PNG -->
+    <section class="diagram-card">
+      <h2>3. Multi-Room House Distribution Wiring (6.png)</h2>
+      <div class="image-box">
+        <img src="6.png" alt="Three-room house electrical distribution wiring diagram">
+      </div>
+
+      <p class="section-title">Diagram Definition</p>
+      <p>This diagram illustrates a complete single-phase residential wiring layout supplying power from a utility pole through a kWh energy meter and distribution board (DB) to three separate rooms.</p>
+
+      <p class="section-title">Connection Breakdown</p>
+      <ul>
+        <li><strong>Service Entry &amp; Meter:</strong> Overhead lines enter the kWh energy meter to measure total household electricity consumption before feeding the main distribution board (DB).</li>
+        <li><strong>Room 1 &amp; Room 2:</strong> Each room receives Live (L) and Neutral (N) feeds to power a wall switchboard (controlling one ceiling fan and one bulb) and a grounded power socket.</li>
+        <li><strong>Room 3:</strong> Features an expanded switchboard controlling one ceiling fan and two light bulbs, alongside a dedicated power socket.</li>
+        <li><strong>Earthing (E):</strong> Every room's power socket is connected to a protective Earth (E) line to prevent electric shock from appliance faults.</li>
+      </ul>
+
+      <div class="caution-box">
+        <strong>Caution &amp; Installation Standards:</strong>
+        <ul>
+          <li><strong>Separate Circuit Breakers:</strong> Use separate Miniature Circuit Breakers (MCBs) in the distribution board for lighting/fan circuits (typically 6A?10A) and power sockets (typically 16A?20A).</li>
+          <li><strong>Switch Polarity:</strong> Ensure all wall switches break the <strong>Live (L)</strong> wire rather than the Neutral (N) wire so fixtures are dead when switched off.</li>
+          <li><strong>Proper Grounding:</strong> Verify that all Earth (E) conductors tie back to a tested main earth rod or grounding busbar.</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+</body>
+</html>

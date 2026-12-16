@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AC and DC Circuits</title>
+
+    <!-- Common CSS file -->
+    <link rel="stylesheet" href="../../css/style1.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header>
+        <h1>About Circuit</h1>
+    </header>
+
+    <main>
+
+        <!-- ================= 1. DC CIRCUIT ================= -->
+        <section id="arrange">
+            <h2>1. DC Circuit (Direct Current)</h2>
+
+            <p>
+                A DC circuit is an electrical circuit in which electric current
+                flows in one direction.
+            </p>
+
+            <h3>Examples</h3>
+            <ul>
+                <li>Battery-powered devices</li>
+                <li>Flashlights</li>
+                <li>Electronic circuits</li>
+                <li>DC power supplies</li>
+                <li>Solar panels</li>
+            </ul>
+
+            <h3>Main Points</h3>
+            <ul>
+                <li>Current flows in one direction.</li>
+                <li>A battery is a common DC source.</li>
+                <li>DC is commonly used in electronic devices.</li>
+            </ul>
+
+            <h3>DC Circuit Diagram</h3>
+           <div class="diagram">
+        <pre>
+        Battery (+) ─── Switch ─── Lamp ─── Battery (-)
+        |                              |
+        └──────────────────────────────┘
+            </pre>
+         </div>
+        </section>
+
+
+        <!-- ================= 2. AC CIRCUIT ================= -->
+        <section id="arrange">
+            <h2>2. AC Circuit (Alternating Current)</h2>
+
+            <p>
+                An AC circuit is an electrical circuit in which the current
+                periodically changes direction.
+            </p>
+
+            <h3>Examples</h3>
+            <ul>
+                <li>Household electrical outlets</li>
+                <li>Air conditioners</li>
+                <li>Refrigerators</li>
+                <li>Washing machines</li>
+                <li>Industrial electrical equipment</li>
+            </ul>
+
+            <h3>Main Points</h3>
+            <ul>
+                <li>Current changes direction periodically.</li>
+                <li>AC is commonly supplied to homes and buildings.</li>
+                <li>Common power frequencies are 50 Hz and 60 Hz, depending
+                    on the country and electrical system.</li>
+            </ul>
+
+            <h3>AC Circuit Diagram</h3>
+         <div class="diagram">
+            <pre>
+       AC Power Source
+              |
+              v
+        ┌───────────┐
+        │   Load    │
+        └───────────┘
+              |
+              └────────── AC Power Source
+
+       Current direction changes periodically.
+            </pre>
+          <div>
+        </section>
+
+
+        <!-- ================= 3. ELECTRICAL CIRCUIT ================= -->
+        <section id="electrical-circuit">
+            <h2>3. What Is an Electrical Circuit?</h2>
+
+            <p>
+                An electrical circuit is a complete path through which
+                electric current can flow.
+            </p>
+
+            <h3>Basic Circuit Components</h3>
+            <ul>
+                <li><strong>Power source:</strong> Supplies electrical energy.</li>
+                <li><strong>Wires:</strong> Provide a path for current.</li>
+                <li><strong>Switch:</strong> Opens or closes the circuit.</li>
+                <li><strong>Load:</strong> Uses electrical energy, such as a lamp.</li>
+            </ul>
+
+            <h3>Basic Circuit Diagram</h3>
+           <div class="diagram">
+
+            <pre>
+        ┌──── Switch ───── Lamp ─────┐
+      |                                            |
+      |                                            |
+        └────── Battery ────────────┘
+            </pre>
+       </div>
+
+            <p>
+                Current can flow when the circuit is closed and a suitable
+                voltage source is connected.
+            </p>
+        </section>
+
+
+        <!-- ================= 4. CIRCUIT POINT / NODE ================= -->
+        <section id="circuit-point">
+            <h2>4. Circuit Point (Node)</h2>
+
+            <p>
+                A node is a point in an electrical circuit where two or more
+                circuit elements are connected.
+            </p>
+
+            <h3>Examples</h3>
+            <ul>
+                <li>A point where two wires join.</li>
+                <li>A connection between a resistor and a battery.</li>
+                <li>A point shared by several circuit components.</li>
+            </ul>
+
+            <h3>Important Note</h3>
+            <p>
+                Voltage is measured between two points in a circuit.
+                In an ideal circuit, points connected directly by an ideal
+                wire belong to the same node and have the same voltage.
+            </p>
+
+            <h3>Node Diagram</h3>
+            <pre>
+        Wire ─────────●───────── Wire
+                     Node
+                       |
+                       |
+                    Component
+            </pre>
+        </section>
+
+
+        <!-- ================= 5. OPEN CIRCUIT ================= -->
+        <section id="open-circuit">
+            <h2>5. Open Circuit</h2>
+
+            <p>
+                An open circuit is a circuit with a break in its conducting
+                path. Therefore, current cannot flow through the complete path.
+            </p>
+
+            <h3>Open Circuit Diagram</h3>
+            <pre>
+        Battery (+) ─── Switch OPEN    Lamp ─── Battery (-)
+                            /
+                           /
+                  Circuit path is broken
+
+                       OPEN CIRCUIT
+            </pre>
+
+            <h3>Examples</h3>
+            <ul>
+                <li>A switch in the OFF position.</li>
+                <li>A broken wire.</li>
+                <li>A disconnected electrical connection.</li>
+            </ul>
+
+            <h3>Main Points</h3>
+            <ul>
+                <li>The circuit path is incomplete.</li>
+                <li>Current through the open path is zero in an ideal circuit.</li>
+                <li>A connected lamp normally does not light.</li>
+            </ul>
+        </section>
+
+
+        <!-- ================= 6. CLOSED CIRCUIT ================= -->
+        <section id="closed-circuit">
+            <h2>6. Closed Circuit</h2>
+
+            <p>
+                A closed circuit has a complete conducting path, allowing
+                current to flow when a suitable voltage source is connected.
+            </p>
+
+           
+            <h3>Examples</h3>
+            <ul>
+                <li>A switch in the ON position.</li>
+                <li>A working flashlight circuit.</li>
+                <li>A complete circuit powering a lamp.</li>
+            </ul>
+
+            <h3>Main Points</h3>
+            <ul>
+                <li>The conducting path is complete.</li>
+                <li>Current can flow if the source and components permit it.</li>
+                <li>A lamp can light when the circuit is working correctly.</li>
+            </ul>
+        </section>
+
+
+        <!-- ================= 7. OPEN VS CLOSED ================= -->
+        <section id="open-vs-closed">
+            <h2>7. Open Circuit vs Closed Circuit</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Open Circuit</th>
+                        <th>Closed Circuit</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Path</td>
+                        <td>Incomplete</td>
+                        <td>Complete</td>
+                    </tr>
+                    <tr>
+                        <td>Current</td>
+                        <td>No current through the open path</td>
+                        <td>Current can flow</td>
+                    </tr>
+                    <tr>
+                        <td>Switch</td>
+                        <td>Usually OFF</td>
+                        <td>Usually ON</td>
+                    </tr>
+                    <tr>
+                        <td>Lamp</td>
+                        <td>Normally OFF</td>
+                        <td>Can turn ON</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+
+        <!-- ================= 8. DC VS AC ================= -->
+        <section id="dc-vs-ac">
+            <h2>8. DC vs AC</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th>DC</th>
+                        <th>AC</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Full Form</td>
+                        <td>Direct Current</td>
+                        <td>Alternating Current</td>
+                    </tr>
+                    <tr>
+                        <td>Direction</td>
+                        <td>One direction</td>
+                        <td>Changes periodically</td>
+                    </tr>
+                    <tr>
+                        <td>Common Source</td>
+                        <td>Battery</td>
+                        <td>AC power supply</td>
+                    </tr>
+                    <tr>
+                        <td>Frequency</td>
+                        <td>0 Hz for steady, non-changing DC</td>
+                        <td>Commonly 50 Hz or 60 Hz</td>
+                    </tr>
+                    <tr>
+                        <td>Common Uses</td>
+                        <td>Electronics and battery-powered devices</td>
+                        <td>Household and industrial power</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+
+        <!-- ================= 9. FOUR BASIC CONDITIONS ================= -->
+        <section id="four-conditions">
+            <h2>9. Four Basic Circuit Conditions</h2>
+
+            <div class="card">
+                <h3>1. DC + Closed Circuit</h3>
+                
+                <p>
+                    DC current can flow in one direction through the complete
+                    circuit.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>2. DC + Open Circuit</h3>
+                
+                <p>
+                    The path is broken, so current cannot flow through the
+                    open circuit.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>3. AC + Closed Circuit</h3>
+               
+                <p>
+                    AC current can flow through the complete circuit and
+                    changes direction periodically.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>4. AC + Open Circuit</h3>
+                <pre>
+AC Source ───--------Switch OFF---------- Load
+    |                         |
+    └────────────── ─────┘
+                </pre>
+                <p>
+                    The path is broken, so current cannot flow through the
+                    open circuit.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- ================= 10. EASY WAY TO REMEMBER ================= -->
+        <section class="key-point">
+            <h2>10. Easy Way to Remember</h2>
+
+            <ul>
+                <li><strong>DC:</strong> Current flows in one direction.</li>
+                <li><strong>AC:</strong> Current changes direction periodically.</li>
+                <li><strong>Circuit:</strong> A path for electric current.</li>
+                <li><strong>Circuit Point (Node):</strong> A connection point.</li>
+                <li><strong>Open Circuit:</strong> Broken path → No current through the open path.</li>
+                <li><strong>Closed Circuit:</strong> Complete path → Current can flow.</li>
+            </ul>
+        </section>
+
+
+        <!-- ================= SAFETY WARNING ================= -->
+        <section class="warning">
+            <h2>Electrical Safety Warning</h2>
+
+            <p>
+                Never touch exposed electrical wires or open electrical
+                equipment. Household AC electricity can cause serious injury
+                or death. Turn off the power and seek help from a qualified
+                electrician when necessary.
+            </p>
+        </section>
+
+    </main>
+
+</body>
+</html>

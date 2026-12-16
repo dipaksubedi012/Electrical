@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kirchhoff's Laws</title>
+
+    <!-- Common CSS file -->
+    <link rel="stylesheet" href="../../css/style1.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header>
+        <h1>Kirchhoff's Laws</h1>
+        <p>Important Laws for Electrical Circuit Analysis</p>
+    </header>
+
+    <div class="container">
+
+        <!-- ================= 1. INTRODUCTION ================= -->
+        <section>
+            <h2>1. What Are Kirchhoff's Laws?</h2>
+
+            <p>
+                Kirchhoff's Laws are important electrical circuit laws used
+                to calculate current and voltage in electrical circuits.
+                They are especially useful for circuits with multiple
+                branches and loops.
+            </p>
+
+            <p>There are two main Kirchhoff's Laws:</p>
+
+            <ol>
+                <li><strong>Kirchhoff's Current Law (KCL)</strong></li>
+                <li><strong>Kirchhoff's Voltage Law (KVL)</strong></li>
+            </ol>
+        </section>
+
+
+        <!-- ================= 2. KCL ================= -->
+        <section>
+            <h2>2. Kirchhoff's Current Law (KCL)</h2>
+
+            <h3>Definition</h3>
+
+            <p>
+                At any junction or node in an electrical circuit, the total
+                current entering the junction is equal to the total current
+                leaving the junction.
+            </p>
+
+            <div class="formula">
+                ƒ° I<sub>in</sub> = ƒ° I<sub>out</sub>
+            </div>
+
+            <h3>Simple Meaning</h3>
+
+            <p>
+                <strong>Total current entering = Total current leaving</strong>
+            </p>
+
+            <div class="example">
+                <h3>Example</h3>
+
+                <p>
+                    Suppose 5 A of current enters a junction and 2 A leaves
+                    through one branch.
+                </p>
+
+                <p>The remaining current is:</p>
+
+                <div class="formula">
+                    5 A - 2 A = 3 A
+                </div>
+
+                <p>
+                    Therefore, <strong>3 A</strong> leaves through the
+                    other branch.
+                </p>
+            </div>
+
+            <div class="key-point">
+                <strong>Remember:</strong>
+                <p>KCL -- Current = Junction / Node</p>
+            </div>
+        </section>
+
+
+        <!-- ================= 3. KVL ================= -->
+        <section>
+            <h2>3. Kirchhoff's Voltage Law (KVL)</h2>
+
+            <h3>Definition</h3>
+
+            <p>
+                Around any closed electrical loop, the algebraic sum of all
+                voltage rises and voltage drops is zero.
+            </p>
+
+            <div class="formula">
+                ƒ° V = 0
+            </div>
+
+            <h3>Simple Meaning</h3>
+
+            <p>
+                <strong>Total voltage rise = Total voltage drop</strong>
+            </p>
+
+            <div class="example">
+                <h3>Example</h3>
+
+                <p>
+                    Suppose a battery supplies <strong>12 V</strong>.
+                    There are two voltage drops:
+                </p>
+
+                <ul>
+                    <li>First resistor = 5 V</li>
+                    <li>Second resistor = 7 V</li>
+                </ul>
+
+                <p>Using KVL:</p>
+
+                <div class="formula">
+                    12 V - 5 V - 7 V = 0 V
+                </div>
+
+                <p>
+                    Therefore, the circuit satisfies Kirchhoff's
+                    Voltage Law.
+                </p>
+            </div>
+
+            <div class="key-point">
+                <strong>Remember:</strong>
+                <p>KVL= Voltage = Closed Loop</p>
+            </div>
+        </section>
+
+
+        <!-- ================= 4. KCL VS KVL ================= -->
+        <section>
+            <h2>4. KCL vs KVL</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Law</th>
+                        <th>Main Quantity</th>
+                        <th>Used At</th>
+                        <th>Formula</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td><strong>KCL</strong></td>
+                        <td>Current</td>
+                        <td>Junction / Node</td>
+                        <td>
+                            ƒ° I<sub>in</sub> = ƒ° I<sub>out</sub>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><strong>KVL</strong></td>
+                        <td>Voltage</td>
+                        <td>Closed Loop</td>
+                        <td>ƒ° V = 0</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+
+        <!-- ================= 5. EXAM POINTS ================= -->
+        <section>
+            <h2>5. Important Exam Points</h2>
+
+            <ul>
+                <li>
+                    <strong>KCL:</strong> Total current entering a junction
+                    equals total current leaving.
+                </li>
+
+                <li>
+                    <strong>KVL:</strong> The algebraic sum of voltages
+                    around a closed loop is zero.
+                </li>
+
+                <li>
+                    KCL is based on the
+                    <strong>conservation of electric charge</strong>.
+                </li>
+
+                <li>
+                    KVL is based on the
+                    <strong>conservation of energy</strong>.
+                </li>
+
+                <li>
+                    KCL is mainly applied at a
+                    <strong>node or junction</strong>.
+                </li>
+
+                <li>
+                    KVL is mainly applied around a
+                    <strong>closed loop</strong>.
+                </li>
+            </ul>
+        </section>
+
+
+        <!-- ================= 6. EASY WAY TO REMEMBER ================= -->
+        <section class="key-point">
+            <h2>6. Easy Way to Remember</h2>
+
+            <div class="formula">
+                KCL = Current = Junction
+            </div>
+
+            <div class="formula">
+                KVL = Voltage = Closed Loop
+            </div>
+
+            <p>
+                <strong>KCL:</strong>
+                What comes in must go out.
+            </p>
+
+            <p>
+                <strong>KVL:</strong>
+                Total voltage supplied equals total voltage dropped
+                in a simple loop with one source and passive voltage drops.
+            </p>
+        </section>
+
+    </div>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <p>Electrical Engineering Learning Notes</p>
+    </footer>
+
+</body>
+</html>

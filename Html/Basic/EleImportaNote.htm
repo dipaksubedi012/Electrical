@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Electrical Engineering - Important Points</title>
+
+    <!-- Existing CSS path: unchanged -->
+    <link rel="stylesheet" href="../../css/style1.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Electrical Engineering</h1>
+    <p>Important Points: Exam &amp; Practical Summary</p>
+</header>
+
+<div class="container">
+
+    <!-- 1. Basic Electrical Quantities -->
+    <div class="card">
+        <h2>1. Basic Electrical Quantities</h2>
+
+        <ul>
+            <li><b>Voltage (V):</b> Electrical potential difference that drives current through a circuit.</li>
+            <li><b>Current (I):</b> Rate of flow of electric charge. Unit: Ampere (A).</li>
+            <li><b>Resistance (R):</b> Opposition to electric current. Unit: Ohm (É∂).</li>
+            <li><b>Power (P):</b> Rate at which electrical energy is transferred or used. Unit: Watt (W).</li>
+            <li><b>Electrical Energy (E):</b> Electrical energy consumed over time. Units: Wh or kWh.</li>
+        </ul>
+
+        <div class="important">
+            <b>Remember:</b> Voltage drives current, current flows, and resistance opposes current.
+        </div>
+    </div>
+
+    <!-- 2. Ohm's Law -->
+    <div class="card">
+        <h2>2. Ohm's Law</h2>
+
+        <div class="formula">
+            V = I Å~ R
+        </div>
+
+        <ul>
+            <li>I = V / R</li>
+            <li>R = V / I</li>
+        </ul>
+
+        <p><b>Memory:</b> Voltage = Current Å~ Resistance.</p>
+    </div>
+
+    <!-- 3. AC and DC -->
+    <div class="card">
+        <h2>3. AC and DC</h2>
+
+        <h3>DC ? Direct Current</h3>
+
+        <ul>
+            <li>Current flows in one direction in a typical DC circuit.</li>
+            <li>Example: Battery-powered circuits.</li>
+        </ul>
+
+        <h3>AC ? Alternating Current</h3>
+
+        <ul>
+            <li>Current periodically changes direction.</li>
+            <li>Example: Household AC electricity.</li>
+        </ul>
+
+        <div class="important">
+            <b>Frequency:</b> Number of cycles per second. Unit = Hertz (Hz).
+        </div>
+    </div>
+
+    <!-- 4. Open, Closed and Short Circuit -->
+    <div class="card">
+        <h2>4. Open, Closed and Short Circuits</h2>
+
+        <ul>
+            <li><b>Closed Circuit:</b> A complete path through which current can flow.</li>
+            <li><b>Open Circuit:</b> A broken path through which current cannot flow in the open branch.</li>
+            <li><b>Short Circuit:</b> An unintended low-resistance path that may cause dangerously high current.</li>
+        </ul>
+    </div>
+
+    <!-- 5. Series and Parallel Circuits -->
+    <div class="card">
+        <h2>5. Series and Parallel Circuits</h2>
+
+        <h3>Series Circuit</h3>
+
+        <ul>
+            <li>The same current flows through all components in a single series path.</li>
+            <li>
+                Total resistance:
+                R<sub>T</sub> = R<sub>1</sub> + R<sub>2</sub> + R<sub>3</sub> + ...
+            </li>
+            <li>If one component becomes open, the series circuit may stop conducting.</li>
+        </ul>
+
+        <h3>Parallel Circuit</h3>
+
+        <ul>
+            <li>The same voltage exists across each parallel branch.</li>
+            <li>Current divides between the branches.</li>
+            <li>One branch can fail while other branches continue operating.</li>
+        </ul>
+    </div>
+
+    <!-- 6. Kirchhoff's Laws -->
+    <div class="card">
+        <h2>6. Kirchhoff's Laws</h2>
+
+        <h3>KCL ? Kirchhoff's Current Law</h3>
+
+        <p>
+            Total current entering a junction equals total current leaving it.
+        </p>
+
+        <h3>KVL ? Kirchhoff's Voltage Law</h3>
+
+        <p>
+            The algebraic sum of all voltage rises and drops around a closed loop is zero.
+        </p>
+    </div>
+
+    <!-- 7. Phase, Neutral and Earth -->
+    <div class="card">
+        <h2>7. Phase, Neutral and Earth</h2>
+
+        <ul>
+            <li><b>Phase (L):</b> The live conductor that supplies voltage to a load.</li>
+            <li><b>Neutral (N):</b> The grounded circuit conductor that provides a return path in many AC systems.</li>
+            <li><b>Earth / PE:</b> Protective Earth, used for electrical safety and fault protection.</li>
+        </ul>
+
+        <div class="warning">
+            <b>Safety:</b> The protective earth conductor (PE) is not normally used as the normal current-return conductor.
+        </div>
+    </div>
+
+    <!-- 8. Three-Phase Power -->
+    <div class="card">
+        <h2>8. Three-Phase Power</h2>
+
+        <p>
+            In a balanced three-phase AC system, the three phase voltages
+            are separated by <b>120Åã electrical angle</b>.
+        </p>
+
+        <ul>
+            <li>L1 ? Phase 1</li>
+            <li>L2 ? Phase 2</li>
+            <li>L3 ? Phase 3</li>
+            <li>N ? Neutral, where provided</li>
+            <li>PE ? Protective Earth</li>
+        </ul>
+
+        <div class="formula">
+            P = Å„3 Å~ V<sub>L</sub> Å~ I<sub>L</sub> Å~ cos É∆
+        </div>
+
+        <p>
+            For a balanced three-phase system, this formula calculates
+            real power using line-to-line voltage (V<sub>L</sub>),
+            line current (I<sub>L</sub>), and power factor (cos É∆).
+        </p>
+    </div>
+
+    <!-- 9. Power Factor -->
+    <div class="card">
+        <h2>9. Power Factor</h2>
+
+        <div class="formula">
+            Power Factor = cos É∆
+        </div>
+
+        <ul>
+            <li>Inductive loads often have a lagging power factor.</li>
+            <li>Capacitive loads often have a leading power factor.</li>
+            <li>Power factor is important in AC systems because it affects current and system efficiency.</li>
+        </ul>
+    </div>
+
+    <!-- 10. Electrical Components -->
+    <div class="card">
+        <h2>10. Electrical Components</h2>
+
+        <h3>Resistor</h3>
+        <p>
+            Opposes current and converts electrical energy mainly into heat.
+        </p>
+
+        <h3>Capacitor</h3>
+        <p>
+            Stores energy in an electric field. It is used for filtering,
+            coupling, timing, and power-factor correction.
+        </p>
+
+        <h3>Inductor</h3>
+        <p>
+            Stores energy in a magnetic field and opposes changes in current.
+        </p>
+
+        <h3>Transformer</h3>
+        <p>
+            Transfers AC electrical energy between circuits through
+            electromagnetic induction. It can step up or step down AC voltage.
+        </p>
+    </div>
+
+    <!-- 11. Conductors and Insulators -->
+    <div class="card">
+        <h2>11. Conductors and Insulators</h2>
+
+        <h3>Conductor</h3>
+        <p>
+            A material that allows electric current to flow relatively easily.
+        </p>
+        <p>Examples: Copper and aluminium.</p>
+
+        <h3>Insulator</h3>
+        <p>
+            A material that strongly resists the flow of electric current.
+        </p>
+        <p>Examples: PVC, rubber, and glass.</p>
+    </div>
+
+    <!-- 12. Electrical Power Transmission -->
+    <div class="card">
+        <h2>12. Electrical Power Transmission</h2>
+
+        <div class="important">
+            <b>
+                Powerhouse Å® Step-Up Transformer Å® High-Voltage Transmission
+                Å® Substation Å® Step-Down Transformer Å® Distribution Å® Home
+            </b>
+        </div>
+
+        <p>
+            High voltage is used for long-distance transmission because,
+            for the same transmitted power and power factor, higher voltage
+            generally means lower current.
+        </p>
+
+        <p>
+            Lower current reduces resistive power losses in transmission lines.
+        </p>
+
+        <div class="formula">
+            Power Loss = I<sup>2</sup> Å~ R
+        </div>
+    </div>
+
+    <!-- 13. HT and LT -->
+    <div class="card">
+        <h2>13. HT and LT</h2>
+
+        <ul>
+            <li><b>HT:</b> High-tension or higher-voltage systems used for electrical distribution and, depending on the system, transmission.</li>
+            <li><b>LT:</b> Low-tension or lower-voltage systems used for local distribution and end users.</li>
+        </ul>
+
+        <div class="warning">
+            <b>Note:</b> Exact voltage classifications depend on the applicable electrical standards and regulations.
+        </div>
+    </div>
+
+    <!-- 14. Motors -->
+    <div class="card">
+        <h2>14. Motors</h2>
+
+        <div class="formula">
+            Electrical Energy Å® Mechanical Energy
+        </div>
+
+        <p>
+            An electric motor converts electrical energy into mechanical
+            energy using electromagnetic effects.
+        </p>
+
+        <ul>
+            <li>AC Motor</li>
+            <li>DC Motor</li>
+            <li>Induction Motor</li>
+        </ul>
+    </div>
+
+    <!-- 15. Electrical Protection -->
+    <div class="card">
+        <h2>15. Electrical Protection</h2>
+
+        <ul>
+            <li><b>Fuse:</b> Opens the circuit when excessive current causes the fuse element to melt.</li>
+            <li><b>MCB:</b> Protects a circuit against overcurrent, including overloads and short circuits within its rated capabilities.</li>
+            <li><b>RCD / RCCB:</b> Detects residual current and provides important additional protection against electric shock. An RCCB alone does not provide overcurrent protection.</li>
+            <li><b>Earthing:</b> Helps provide a fault-current path and supports protective-device operation.</li>
+            <li><b>Overload Protection:</b> Protects equipment against excessive current over time.</li>
+        </ul>
+    </div>
+
+    <!-- 16. Electrical Safety -->
+    <div class="card">
+        <h2>16. Electrical Safety</h2>
+
+        <div class="important">
+            <b>
+                Switch Off Å® Isolate Å® Lock/Tag if required
+                Å® Verify Absence of Voltage Å® Work Safely
+            </b>
+        </div>
+
+        <ul>
+            <li>Never touch exposed conductors unnecessarily.</li>
+            <li>Do not work on energized circuits unless properly authorized and equipped.</li>
+            <li>Use appropriate personal protective equipment (PPE).</li>
+            <li>Use suitable insulated tools where required.</li>
+            <li>Verify the absence of voltage with an appropriate tester and safe procedure.</li>
+            <li>Keep water away from electrical equipment.</li>
+            <li>Replace damaged cables.</li>
+            <li>Never bypass protective devices.</li>
+        </ul>
+    </div>
+
+    <!-- 17. Cable Selection -->
+    <div class="card">
+        <h2>17. Cable Selection</h2>
+
+        <p>Cable selection depends on the following factors:</p>
+
+        <ul>
+            <li>Current-carrying capacity</li>
+            <li>Conductor material</li>
+            <li>Cable cross-sectional area</li>
+            <li>Installation method</li>
+            <li>Ambient temperature</li>
+            <li>Cable length</li>
+            <li>Voltage drop</li>
+            <li>Number of loaded conductors</li>
+            <li>Protective-device rating</li>
+        </ul>
+
+        <div class="warning">
+            <b>Safety:</b> Do not select cable size based on current alone.
+            Installation conditions, voltage drop, protective devices,
+            and applicable electrical standards must also be considered.
+        </div>
+    </div>
+
+    <!-- 18. Electrical Tools -->
+    <div class="card">
+        <h2>18. Electrical Tools</h2>
+
+        <ul>
+            <li><b>Multimeter:</b> Measures quantities such as voltage and resistance, and current when correctly connected and supported by the instrument.</li>
+            <li><b>Voltage Tester:</b> Checks for the presence of voltage.</li>
+            <li><b>Wire Stripper:</b> Removes insulation from wires.</li>
+            <li><b>Crimping Tool:</b> Makes crimped electrical connections.</li>
+            <li><b>Pliers:</b> Grip, bend, or cut wires depending on the tool type.</li>
+            <li><b>Insulation Tester:</b> Tests insulation resistance.</li>
+            <li><b>Clamp Meter:</b> Measures current without opening the circuit when used correctly and within its rated capabilities.</li>
+        </ul>
+    </div>
+
+    <!-- 19. CPR and AED -->
+    <div class="card">
+        <h2>19. CPR / AED</h2>
+
+        <p>
+            If someone is unresponsive and not breathing normally:
+        </p>
+
+        <ol>
+            <li>Ensure the scene is safe, especially if electricity may be involved.</li>
+            <li>Call emergency services and follow the dispatcher's instructions.</li>
+            <li>Start CPR according to your training and current emergency guidance.</li>
+            <li>Use an AED as soon as it is available.</li>
+            <li>Follow the AED's voice and visual instructions.</li>
+        </ol>
+    </div>
+
+    <!-- 20. Important Formulas -->
+    <div class="card">
+        <h2>20. Most Important Formulas</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Topic</th>
+                    <th>Formula</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Ohm's Law</td>
+                    <td><b>V = I Å~ R</b></td>
+                </tr>
+
+                <tr>
+                    <td>Electrical Power (DC)</td>
+                    <td><b>P = V Å~ I</b></td>
+                </tr>
+
+                <tr>
+                    <td>DC Resistive Power</td>
+                    <td><b>P = I<sup>2</sup>R = V<sup>2</sup> / R</b></td>
+                </tr>
+
+                <tr>
+                    <td>Electrical Energy</td>
+                    <td><b>E = P Å~ t</b></td>
+                </tr>
+
+                <tr>
+                    <td>Series Resistance</td>
+                    <td>
+                        <b>
+                            R<sub>T</sub> = R<sub>1</sub> + R<sub>2</sub> + ...
+                        </b>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Balanced Three-Phase Real Power</td>
+                    <td>
+                        <b>
+                            P = Å„3 Å~ V<sub>L</sub> Å~ I<sub>L</sub> Å~ cos É∆
+                        </b>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Electrical Energy Conversion</td>
+                    <td><b>1 kWh = 1000 Wh</b></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Final Easy Memory -->
+    <div class="card">
+        <h2>Final Easy Memory</h2>
+
+        <div class="memory">
+
+            <p><b>V Å®</b> Voltage / Potential Difference</p>
+            <p><b>I Å®</b> Current / Flow of Charge</p>
+            <p><b>R Å®</b> Resistance / Opposition</p>
+            <p><b>P Å®</b> Power</p>
+            <p><b>E Å®</b> Energy</p>
+            <p><b>AC Å®</b> Alternating Current</p>
+            <p><b>DC Å®</b> Direct Current</p>
+            <p><b>L Å®</b> Phase / Live Conductor</p>
+            <p><b>N Å®</b> Neutral</p>
+            <p><b>PE Å®</b> Protective Earth</p>
+            <p><b>Fuse / MCB Å®</b> Overcurrent Protection</p>
+            <p><b>RCD / RCCB Å®</b> Residual-Current Protection</p>
+            <p><b>Transformer Å®</b> Changes AC Voltage</p>
+            <p><b>Motor Å®</b> Electrical Energy Å® Mechanical Energy</p>
+            <p><b>Generator Å®</b> Mechanical Energy Å® Electrical Energy</p>
+            <p>
+                <b>
+                    Powerhouse Å® Transmission Å® Substation
+                    Å® Distribution Å® Home
+                </b>
+            </p>
+
+        </div>
+    </div>
+
+    <!-- Final Safety Notice -->
+    <div class="card">
+        <h2>Final Safety Notice</h2>
+
+        <p>
+            These notes are for learning and exam preparation.
+            Actual electrical work must follow applicable Japanese
+            electrical standards, equipment instructions, workplace
+            safety rules, and qualified-worker procedures.
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    <p>Electrical Engineering Study Notes</p>
+</footer>
+
+</body>
+</html>

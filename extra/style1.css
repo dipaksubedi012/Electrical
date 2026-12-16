@@ -1,0 +1,775 @@
+
+/* =========================================================
+   ELECTRICAL PROJECT - COMMON CSS
+   File: style.css
+
+   PURPOSE:
+   1. Common design for all HTML pages
+   2. Reusable classes and IDs
+   3. Electrical formulas, diagrams, tables and notes
+   4. Responsive design for PC, tablet and mobile
+   ========================================================= */
+
+
+/* =========================================================
+   1. BASIC RESET
+   Remove default browser margin and padding
+   ========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Enable smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Common style for the entire webpage */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    background: #f4f7f9;
+    color: #222;
+    padding: 20px;
+}
+
+/* Images must fit inside their containers */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Prevent long text from breaking the layout */
+p {
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   2. MAIN CONTAINER
+   Keeps the main content centered
+   ========================================================= */
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 25px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+/* =========================================================
+   3. HEADER AND HEADINGS
+   Used for page titles and section headings
+   ========================================================= */
+
+header {
+    background: #4f6d86;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    border-radius: 8px;
+}
+
+h1 {
+    margin: 0;
+    text-align: center;
+}
+
+h2 {
+    color: #48667e;
+    text-align: center;
+}
+
+h3 {
+    color: #387487;
+    text-align: center;
+}
+
+/* Reusable heading classes */
+.header-title,
+.page-title {
+    font-size: 28px;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 22px;
+    color: #123b5d;
+}
+
+
+/* =========================================================
+   4. NAVIGATION
+   Used for menus and navigation links
+   ========================================================= */
+
+nav {
+    margin: 15px 0;
+}
+
+/* Arrange navigation links in a flexible row */
+.nav-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+}
+
+/* Navigation link design */
+.nav-link {
+    display: block;
+    padding: 10px 15px;
+    background: #123b5d;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background 0.3s ease;
+}
+
+/* Change link background on hover */
+.nav-link:hover {
+    background: #176b87;
+}
+
+
+/* =========================================================
+   5. MAIN CONTENT AND SECTIONS
+   Separate information into readable sections
+   ========================================================= */
+
+main {
+    margin-top: 20px;
+}
+
+/* Common section box */
+.section {
+    background: white;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+/* Add spacing below section headings */
+.section h2,
+.section h3 {
+    margin-bottom: 12px;
+}
+
+
+/* =========================================================
+   6. EXPLANATION AND DEFINITION BOXES
+   Used for definitions, notes and explanations
+   ========================================================= */
+
+/* General explanation */
+.box {
+    background: #eef6ff;
+    border-left: 5px solid #1976d2;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 6px;
+}
+
+/* Electrical term definition */
+.definition {
+    background: #eaf4ff;
+    padding: 15px;
+    margin: 15px 0;
+    border-left: 5px solid #174a7e;
+    border-radius: 5px;
+}
+
+/* Information that students should remember */
+.remember .memory {
+    background: #fff8d9;
+    padding: 15px;
+    margin: 15px 0;
+    border-left: 5px solid #e0a800;
+    border-radius: 5px;
+}
+
+/* Dark background for short revision notes */
+ 
+
+
+/* =========================================================
+   7. DIAGRAMS AND ELECTRICAL POWER FLOW
+   Used for circuit diagrams and system flowcharts
+   ========================================================= */
+
+/* Direction text and arrows */
+.direction {
+    font-size: 20px;
+    text-align: center;
+    margin: 15px 0;
+}
+
+/* Text-based circuit diagram */
+.diagram {
+    padding: 15px;
+    margin: 15px 0;
+    background: #222;
+    color: white;
+    border-radius: 8px;
+    text-align: center;
+    font-family: monospace;
+    font-weight: bold;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    overflow-x: auto;
+}
+
+/* Arrow between components */
+.arrow {
+    font-size: 25px;
+    font-weight: bold;
+    color: #39318b;
+    text-align: center;
+}
+
+/* Power station to consumer diagram */
+.power-system {
+    background: #f8f9fa;
+    border: 2px solid #1f4e79;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+/* =========================================================
+   8. ELECTRICAL FORMULAS AND VALUES
+   Used for voltage, current, resistance and power
+   ========================================================= */
+
+/* Highlight electrical formulas */
+.formula {
+    background: #eaf2f8;
+    border: 2px solid #1f4e79;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+/* Make important values bold */
+.size,
+.ampere,
+.number {
+    font-weight: bold;
+}
+
+
+/* =========================================================
+   9. WARNINGS AND ELECTRICAL SAFETY
+   Used for dangerous situations and precautions
+   ========================================================= */
+
+/* General warning box */
+.warning {
+    background: #fff3cd;
+    border-left: 5px solid #d8525d;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 5px;
+}
+
+/* Safety information box */
+.safety {
+    background: #fff3cd;
+    border-left: 5px solid #ffc107;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+/* Unique safety section */
+#safety {
+    border: 2px solid #e53935;
+}
+
+/* Rules and general notes */
+.rule,
+.note {
+    background: #fff3cd;
+    border-left: 5px solid #ffc107;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 6px;
+}
+
+
+/* =========================================================
+   10. IMPORTANT POINTS AND EXAM NOTES
+   Used for revision and examination preparation
+   ========================================================= */
+
+/* Special unique element with id="important" */
+#important {
+    border: 2px solid #ff9800;
+}
+
+/* Reusable important information box */
+.important {
+    background: #eaf8ed;
+    border-left: 5px solid #e0a800;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+
+/* Heading inside important box */
+.important h2 {
+    color: #a66a00;
+}
+
+/* Exam preparation box */
+.exam {
+    background: #eafbea;
+    border-left: 5px solid #28a745;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 5px;
+}
+
+/* Main key-point box */
+.key-point {
+    background: #e8f5e9;
+    border-left: 5px solid #2e7d32;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 8px;
+}
+
+.key-point h2 {
+    color: #2e7d32;
+    margin-top: 0;
+}
+
+
+/* =========================================================
+   11. LISTS
+   Used for steps, components and learning points
+   ========================================================= */
+
+ul,
+ol {
+    padding-left: 25px;
+    margin: 10px 0 15px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+
+/* =========================================================
+   12. CARDS AND ELECTRICAL COMPONENTS
+   Used for topic cards and component descriptions
+   ========================================================= */
+
+/* General card */
+.card {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Grid layout for multiple cards */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+/* Electrical component box */
+.component {
+    background: #f8fafc;
+    border-left: 5px solid #176b87;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+/* Introductory information box */
+.intro {
+    background: white;
+    color: #555;
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.intro h2 {
+    color: #1f4e79;
+    margin-top: 0;
+}
+
+
+/* =========================================================
+   13. TABLES
+   Used for electrical data and comparisons
+   ========================================================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+/* Table cells and headings */
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+/* Table heading background */
+th {
+    background: #e9eef2;
+}
+
+/* Alternate row background */
+tr:nth-child(even) {
+    background: #f8f9fa;
+}
+
+/* Wrap wide tables to allow horizontal scrolling */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* Preserve readable table width on mobile */
+.table-wrapper table {
+    min-width: 500px;
+}
+
+
+/* =========================================================
+   14. TIMELINE AND FLOWCHART
+   Used for electrical history and power generation flow
+   ========================================================= */
+
+/* Timeline outer spacing */
+.timeline {
+    margin: 30px 0;
+}
+
+/* Timeline container */
+.timeline-flow {
+    background: white;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.timeline-flow h2 {
+    text-align: center;
+    color: #1f4e79;
+}
+
+/* Arrange flowchart items */
+.flow {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* Individual flowchart box */
+.flow-box {
+    background: #eaf2f8;
+    border: 2px solid #1f4e79;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+/* =========================================================
+   15. COMPARISON AND HISTORY
+   Used for AC vs DC and historical information
+   ========================================================= */
+
+/* Compare two or more items in columns */
+.comparison {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+/* Historical event box */
+.event {
+    background: white;
+    border-left: 5px solid #1f4e79;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 0 10px 10px 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.event h2 {
+    color: #1f4e79;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+/* Year label */
+.year {
+    display: inline-block;
+    background: #1f4e79;
+    color: white;
+    padding: 5px 12px;
+    margin-bottom: 10px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* Inventor or important person information */
+.people {
+    background: white;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.people h2 {
+    color: #1f4e79;
+    text-align: center;
+}
+
+/* Name of an important person */
+.key-person {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+
+/* =========================================================
+   16. CODE EXAMPLES
+   Used for HTML, CSS and JavaScript examples
+   ========================================================= */
+
+/* Highlight an example */
+.example {
+    background: #fff8e1;
+    border-left: 5px solid #ffb300;
+    padding: 15px;
+    margin: 15px 0;
+    overflow-wrap: anywhere;
+}
+
+/* Keep long code inside the page */
+pre {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+/* Monospace font for code */
+code {
+    font-family: Consolas, monospace;
+}
+
+
+/* =========================================================
+   17. TRANSFORMER STEP-UP AND STEP-DOWN
+   Used for transformer learning topics
+   ========================================================= */
+
+/* Step-up transformer explanation */
+.step-up {
+    background: #edf7ed;
+    border-left: 5px solid #2e7d32;
+    padding: 12px;
+    margin: 12px 0;
+}
+
+/* Step-down transformer explanation */
+.step-down {
+    background: #fff4e5;
+    border-left: 5px solid #ef6c00;
+    padding: 12px;
+    margin: 12px 0;
+}
+
+
+/* =========================================================
+   18. BUTTONS
+   Common button appearance and hover effect
+   ========================================================= */
+
+button {
+    background: #123b5d;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+/* Change button background on hover */
+button:hover {
+    background: #176b87;
+}
+
+/* Keyboard focus for accessibility */
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #ff9800;
+    outline-offset: 3px;
+}
+
+
+/* =========================================================
+   19. FOOTER
+   Bottom section of every page
+   ========================================================= */
+
+.footer {
+    background: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 8px;
+}
+
+/* Footer paragraph spacing */
+.footer-text {
+    margin: 5px 0;
+}
+
+
+/* =========================================================
+   20. UNIQUE IDS
+   IDs should identify unique elements on a page
+   ========================================================= */
+
+/* Position adjustment when scrolling to the top anchor */
+#top {
+    scroll-margin-top: 70px;
+}
+
+
+
+/* =========================================================
+   21. RESPONSIVE DESIGN - TABLET
+   Applies to screens 768px wide or smaller
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    /* Use full available width */
+    .container {
+        width: 100%;
+        padding: 18px;
+    }
+
+    /* Reduce heading sizes */
+    .header-title,
+    .page-title {
+        font-size: 24px;
+    }
+
+    .section-title {
+        font-size: 20px;
+    }
+
+    /* Stack grid items vertically */
+    .comparison,
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Stack navigation links vertically */
+    .nav-list {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-link {
+        padding: 10px;
+    }
+}
+
+
+/* =========================================================
+   22. RESPONSIVE DESIGN - SMALL MOBILE
+   Applies to screens 480px wide or smaller
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    /* Reduce outside spacing on small screens */
+    body {
+        font-size: 15px;
+        padding: 10px;
+    }
+
+    /* Reduce container padding */
+    .container {
+        padding: 12px;
+    }
+
+    /* Smaller page headings */
+    .header-title,
+    .page-title {
+        font-size: 21px;
+    }
+
+    .section-title {
+        font-size: 18px;
+    }
+
+    /* Make formulas fit smaller screens */
+    .formula {
+        font-size: 17px;
+        padding: 10px;
+    }
+
+    /* Reduce card padding */
+    .card {
+        padding: 14px;
+    }
+
+    /* Keep wide tables readable and scrollable */
+    .table-wrapper table {
+        min-width: 500px;
+    }
+}
+
+
+/* =========================================================
+   END OF ELECTRICAL PROJECT COMMON CSS
+   Link this file to all HTML pages
+   ========================================================= */

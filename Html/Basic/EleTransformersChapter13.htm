@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Transformers</title>
+
+    <!-- Common CSS file -->
+    <link rel="stylesheet" href="../../css/style1.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <h1> Transformers</h1>
+
+        <!-- Introduction -->
+        <div class="box">
+            <p>
+                A <strong>transformer</strong> is an electrical device that
+                transfers electrical energy from one circuit to another using
+                <strong>electromagnetic induction</strong>. It is mainly used
+                with <strong>AC (Alternating Current)</strong> to increase
+                or decrease voltage.
+            </p>
+        </div>
+
+        <!-- 1. Primary and Secondary Coils -->
+        <h2>1. Primary and Secondary Coils</h2>
+
+        <p>A transformer has two main coils:</p>
+
+        <table>
+            <tr>
+                <th>Part</th>
+                <th>Symbol</th>
+                <th>Function</th>
+            </tr>
+
+            <tr>
+                <td>Primary coil</td>
+                <td>N<sub>p</sub></td>
+                <td>Connected to the input AC supply.</td>
+            </tr>
+
+            <tr>
+                <td>Secondary coil</td>
+                <td>N<sub>s</sub></td>
+                <td>Connected to the output/load.</td>
+            </tr>
+
+            <tr>
+                <td>Magnetic core</td>
+                <td>Core</td>
+                <td>Provides a path for magnetic flux between the coils.</td>
+            </tr>
+        </table>
+
+        <ul>
+            <li>
+                The primary and secondary coils are normally electrically
+                isolated.
+            </li>
+            <li>
+                Energy is transferred through the magnetic field.
+            </li>
+        </ul>
+
+        <!-- 2. Step-Up Transformer -->
+        <h2>2. Step-Up Transformer</h2>
+
+        <div class="step-up">
+            <p>
+                A <strong>step-up transformer increases voltage</strong>.
+            </p>
+
+            <p>
+                If <strong>N<sub>s</sub> &gt; N<sub>p</sub></strong>,
+                then <strong>V<sub>s</sub> &gt; V<sub>p</sub></strong>.
+            </p>
+        </div>
+
+        <div class="example">
+            <h3>Example</h3>
+
+            <p>Primary turns = 100 turns</p>
+            <p>Secondary turns = 500 turns</p>
+            <p>Input voltage = 100 V</p>
+
+            <div class="formula">
+                V<sub>s</sub> = (N<sub>s</sub> / N<sub>p</sub>) *  V<sub>p</sub>
+            </div>
+
+            <div class="formula">
+                V<sub>s</sub> = (500 / 100) * 100 = 500 V
+            </div>
+
+            <p>
+                Voltage increases from
+                <strong>100 V Å® 500 V</strong>.
+            </p>
+        </div>
+
+        <!-- 3. Step-Down Transformer -->
+        <h2>3. Step-Down Transformer</h2>
+
+        <div class="step-down">
+            <p>
+                A <strong>step-down transformer decreases voltage</strong>.
+            </p>
+
+            <p>
+                If <strong>N<sub>s</sub> &lt; N<sub>p</sub></strong>,
+                then <strong>V<sub>s</sub> &lt; V<sub>p</sub></strong>.
+            </p>
+        </div>
+
+        <div class="example">
+            <h3>Example</h3>
+
+            <p>Primary turns = 500 turns</p>
+            <p>Secondary turns = 100 turns</p>
+            <p>Input voltage = 500 V</p>
+
+            <div class="formula">
+                V<sub>s</sub> = (N<sub>s</sub> / N<sub>p</sub>) * V<sub>p</sub>
+            </div>
+
+            <div class="formula">
+                V<sub>s</sub> = (100 / 500) * 500 = 100 V
+            </div>
+
+            <p>
+                Voltage decreases from
+                <strong>500 V ~ 100 V</strong>.
+            </p>
+        </div>
+
+        <!-- 4. Relationship Between Voltage and Turns -->
+        <h2>4. Relationship Between Voltage and Turns</h2>
+
+        <p>For an ideal transformer:</p>
+
+        <div class="formula">
+            V<sub>s</sub> / V<sub>p</sub> = N<sub>s</sub> / N<sub>p</sub>
+        </div>
+
+        <table>
+            <tr>
+                <th>Symbol</th>
+                <th>Meaning</th>
+            </tr>
+
+            <tr>
+                <td>V<sub>p</sub></td>
+                <td>Primary voltage</td>
+            </tr>
+
+            <tr>
+                <td>V<sub>s</sub></td>
+                <td>Secondary voltage</td>
+            </tr>
+
+            <tr>
+                <td>N<sub>p</sub></td>
+                <td>Number of primary turns</td>
+            </tr>
+
+            <tr>
+                <td>N<sub>s</sub></td>
+                <td>Number of secondary turns</td>
+            </tr>
+        </table>
+
+        <div class="box">
+            <p><strong>More turns Å® Higher voltage</strong></p>
+            <p><strong>Fewer turns Å® Lower voltage</strong></p>
+        </div>
+
+        <!-- 5. Power Relationship -->
+        <h2>5. Power Relationship</h2>
+
+        <p>
+            In an ideal transformer, input power is equal to output power:
+        </p>
+
+        <div class="formula">
+            P<sub>p</sub> = P<sub>s</sub>
+        </div>
+
+        <p>Electrical power is calculated using:</p>
+
+        <div class="formula">
+            P = V Å~ I
+        </div>
+
+        <ul>
+            <li>When voltage increases, current decreases.</li>
+            <li>When voltage decreases, current increases.</li>
+        </ul>
+
+        <!-- 6. Applications -->
+        <h2>6. Applications</h2>
+
+        <ul>
+            <li>Electrical power transmission</li>
+            <li>Power distribution</li>
+            <li>Power supplies</li>
+            <li>Electronic equipment</li>
+            <li>Electrical isolation</li>
+        </ul>
+
+        <!-- Key Point -->
+        <div class="box">
+            <strong>Key Point:</strong>
+            Transformers step AC voltage up or down according to the ratio
+            of secondary turns to primary turns.
+        </div>
+
+    </div>
+</body>
+</html>
