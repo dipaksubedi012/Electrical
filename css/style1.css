@@ -882,9 +882,14 @@ a:focus-visible {
         z-index: 1000;
         box-shadow: 3px 3px 10px rgba(0,0,0,0.4);
     }
+	aside a {
+    display: block;
+    width: 100%;
+}
 
-    aside.active {
-        display: flex;
+   aside.active {
+    display: flex;
+    flex-direction: column;
     }
 
     main {
