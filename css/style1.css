@@ -778,7 +778,16 @@ a:focus-visible {
     margin: 5px 0;
 }
 
-
+/* phone adujust */
+/* Hamburger Button */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
 
 
 /* Position adjustment when scrolling to the top anchor */
@@ -826,11 +835,71 @@ a:focus-visible {
     .nav-link {
         padding: 10px;
     }
-    .containers{
-        flex-direction: column;
-     }
-     iframe{height: 500px;}
+   /* Mobile Responsive */
+	header {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 16px;
+        text-align: center;
+        flex: 1;
+    }
+
+    header .logo img {
+        width: 40px;
+        height: auto;
+    }
+
+    .datetime {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .containers {
+        display: block;
+        position: relative;
+    }
+
+    aside {
+        display: none;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 280px;
+        max-width: 85%;
+        height: calc(100vh - 70px);
+        overflow-y: auto;
+        z-index: 1000;
+        box-shadow: 3px 3px 10px rgba(0,0,0,0.4);
+    }
+
+    aside.active {
+        display: flex;
+    }
+
+    main {
+        width: 100%;
+    }
+
+    iframe {
+        width: 100%;
+        height: 85vh;
+    }
+
+    footer {
+        font-size: 12px;
+        text-align: center;
+    }
 }
+    
 
 
 /* =========================================================
